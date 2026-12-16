@@ -7,12 +7,12 @@ export const CONTENT_UPDATED_AT = "2026-12-16";
 export const PROFESSIONAL = {
   name: "Margareth Almeida",
   shortName: "Margareth Almeida",
-  title: "Psicopedagoga e Neuropsicopedagoga",
+  title: "Neuropsicopedagoga",
   handle: "@neuromargarethapoio",
   tagline: "Transformando desafios em conquistas, com ciência e afeto.",
   manifestoLead:
     "Toda criança merece ser compreendida, acolhida e ter o suporte certo para florescer.",
-  bio: "Pedagoga, psicopedagoga e neuropsicopedagoga com mais de 10 anos de vivência na educação regular e na Educação Especial. Pós-graduada em Neuropsicopedagogia, Educação Inclusiva e ABA (Análise do Comportamento Aplicada), e mestranda em Educação Inclusiva. Atende presencialmente em Santos, na Avenida Ana Costa, 79A, recebendo crianças, adolescentes e famílias de toda a Baixada Santista e do Litoral de São Paulo.",
+  bio: "Pedagoga e Neuropsicopedagoga com mais de 10 anos de vivência na educação regular e na Educação Especial. Pós-graduada em Neuropsicopedagogia, Educação Inclusiva e ABA (Análise do Comportamento Aplicada), e mestranda em Educação Inclusiva. Realiza atendimento neuropsicopedagógico presencial em Santos, na Avenida Ana Costa, 79A, recebendo crianças, adolescentes e famílias de toda a Baixada Santista e do Litoral de São Paulo.",
   credentials: [
     "Graduação em Pedagogia",
     "Pós-graduação em Neuropsicopedagogia",
@@ -34,7 +34,7 @@ export const PROFESSIONAL = {
 export const WHATSAPP_NUMBER = "5513978141244";
 export const WHATSAPP_DISPLAY = "(13) 97814-1244";
 export const WHATSAPP_DEFAULT_TEXT =
-  "Olá, Margareth! Encontrei sua página de psicopedagogia em Santos e gostaria de conversar sobre um atendimento presencial na Av. Ana Costa, 79A.";
+  "Olá, Margareth! Encontrei sua página de neuropsicopedagogia em Santos e gostaria de conversar sobre um atendimento presencial na Av. Ana Costa, 79A.";
 
 export function buildWhatsAppUrl(message: string = WHATSAPP_DEFAULT_TEXT): string {
   return `https://api.whatsapp.com/send/?phone=${WHATSAPP_NUMBER}&text=${encodeURIComponent(
@@ -110,28 +110,31 @@ export const COASTAL_REGIONS = [
 export const COMPARISON_ROWS = [
   {
     aspect: "O que investiga",
-    reforco: "Foca apenas na matéria atrasada ou na lição da semana.",
-    psicopedagogia:
-      "Mapeia como o cérebro aprende: atenção, memória, linguagem, percepção, funções executivas e vínculo emocional.",
+    semAcompanhamento:
+      "A família vê notas baixas, choro ou distração, mas não sabe onde o processo de aprender está travando.",
+    neuropsicopedagogia:
+      "Avalia como o cérebro aprende na prática: atenção, memória, linguagem, percepção, funções executivas e vínculo emocional.",
   },
   {
-    aspect: "Por que o bloqueio volta",
-    reforco:
-      "A criança decora para a prova, mas o mesmo travamento reaparece no bimestre seguinte.",
-    psicopedagogia:
-      "Identifica a raiz do bloqueio (como consciência fonológica, planejamento ou sobrecarga sensorial) e ensina estratégias duradouras.",
+    aspect: "Raiz da dificuldade",
+    semAcompanhamento:
+      "A criança tenta compensar sozinha, se desgasta e o mesmo bloqueio volta a aparecer a cada bimestre.",
+    neuropsicopedagogia:
+      "Identifica a causa real (como consciência fonológica, memória de trabalho, planejamento ou sobrecarga sensorial) e constrói intervenção sob medida.",
   },
   {
-    aspect: "Necessidade de laudo",
-    reforco: "Não realiza avaliação estruturada do processo cognitivo.",
-    psicopedagogia:
-      "Acolhe com ou sem laudo fechado (TEA, TDAH, dislexia, discalculia ou dificuldades escolares sem diagnóstico) e orienta encaminhamentos quando necessários.",
+    aspect: "Com ou sem laudo",
+    semAcompanhamento:
+      "Pais ficam inseguros esperando meses por um diagnóstico fechado sem saber como ajudar no dia a dia.",
+    neuropsicopedagogia:
+      "O atendimento acolhe com ou sem laudo médico (TEA, TDAH, dislexia, discalculia ou atrasos escolares) e orienta encaminhamentos quando necessários.",
   },
   {
-    aspect: "Papel da família e da escola",
-    reforco: "Atua isoladamente sobre cadernos e exercícios prontos.",
-    psicopedagogia:
-      "Alinha rotina doméstica sem culpa, fortalece a autoestima da criança e constrói pontes claras com professores e coordenação.",
+    aspect: "Família e escola",
+    semAcompanhamento:
+      "A rotina em casa vira fonte de culpa e exaustão, e o diálogo com a escola perde clareza.",
+    neuropsicopedagogia:
+      "Oferece orientação parental prática para casa, fortalece a autoestima da criança e constrói pontes técnicas com professores e coordenação.",
   },
 ] as const;
 
@@ -150,7 +153,7 @@ export const PUZZLE_PIECES: PuzzlePieceMeta[] = [
     phaseTitle: "Quando tudo parece solto",
     description:
       "Em casa e na escola, a dificuldade aparece como desinteresse, choro na lição ou notas baixas. Na verdade, são peças pedindo leitura técnica.",
-    hex: "#09274B",
+    hex: "#102D47",
   },
   {
     id: 2,
@@ -158,7 +161,7 @@ export const PUZZLE_PIECES: PuzzlePieceMeta[] = [
     phaseTitle: "Mapeando como a mente aprende",
     description:
       "Investigamos atenção sustentada, memória de trabalho, linguagem escrita e raciocínio lógico para enxergar onde o caminho trava.",
-    hex: "#2A7F8A",
+    hex: "#1D466B",
   },
   {
     id: 3,
@@ -166,7 +169,7 @@ export const PUZZLE_PIECES: PuzzlePieceMeta[] = [
     phaseTitle: "Organização que gera segurança",
     description:
       "Transformamos tarefas grandes e assustadoras em passos previsíveis que a criança consegue iniciar, sustentar e concluir.",
-    hex: "#16466F",
+    hex: "#0B2238",
   },
   {
     id: 4,
@@ -174,7 +177,7 @@ export const PUZZLE_PIECES: PuzzlePieceMeta[] = [
     phaseTitle: "Unindo ciência e afeto",
     description:
       "Nenhuma criança aprende sob medo ou comparação. O vínculo seguro abre espaço para errar, tentar de novo e descobrir o próprio ritmo.",
-    hex: "#A64B2A",
+    hex: "#BB4911",
   },
   {
     id: 5,
@@ -182,7 +185,7 @@ export const PUZZLE_PIECES: PuzzlePieceMeta[] = [
     phaseTitle: "Paz na rotina de casa",
     description:
       "Pais deixam de carregar culpa e recebem combinados concretos para transformar a hora da lição em momento de parceria.",
-    hex: "#C88664",
+    hex: "#D45E21",
   },
   {
     id: 6,
@@ -190,7 +193,7 @@ export const PUZZLE_PIECES: PuzzlePieceMeta[] = [
     phaseTitle: "Adaptações que incluem",
     description:
       "Diálogo técnico sobre PEI, adaptações pedagógicas e estratégias de sala de aula para que o estudante participe com dignidade.",
-    hex: "#E8A060",
+    hex: "#E18F64",
   },
   {
     id: 7,
@@ -198,7 +201,7 @@ export const PUZZLE_PIECES: PuzzlePieceMeta[] = [
     phaseTitle: "A peça central se encaixa",
     description:
       "Quando ciência, família e acolhimento se unem, a criança descobre que é capaz e passa a florescer na escola e na vida.",
-    hex: "#58C59A",
+    hex: "#FBECDF",
   },
 ];
 
@@ -309,7 +312,7 @@ export const CLINICAL_STEPS = [
 export type ProjectCategory =
   | "Ferramentas & Loja"
   | "Livros & eBooks"
-  | "Materiais & Social";
+  | "Materiais & Imprensa";
 
 export interface MargarethProject {
   id: string;
@@ -321,7 +324,7 @@ export interface MargarethProject {
   url: string;
   cover?: string;
   highlight?: boolean;
-  accent: "navy" | "terra" | "gold" | "teal" | "sage";
+  accent: "navy" | "terra" | "peach" | "cream";
 }
 
 export const MARGARETH_PROJECTS: MargarethProject[] = [
@@ -335,7 +338,7 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
     ctaLabel: "Abrir app gratuito",
     url: "https://www.caaneuro.online/",
     highlight: true,
-    accent: "sage",
+    accent: "navy",
   },
   {
     id: "brinqueteando",
@@ -347,7 +350,7 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
     ctaLabel: "Conhecer a loja",
     url: "https://brinqueteando.online/",
     highlight: true,
-    accent: "gold",
+    accent: "terra",
   },
   {
     id: "neurotriagem",
@@ -358,7 +361,7 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
       "Questionário estruturado online para apoiar pais e educadores na observação inicial de sinais do neurodesenvolvimento antes de agendar uma avaliação completa.",
     ctaLabel: "Fazer triagem online",
     url: "https://teste-triagem.nexaclouds.online/",
-    accent: "teal",
+    accent: "peach",
   },
   {
     id: "os-dois-iguais",
@@ -407,12 +410,12 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
     ctaLabel: "Conhecer a história",
     url: "https://mundo-colorido-de-leo.nexaclouds.online/",
     cover: "/images/covers/mundo-colorido-de-leo.webp",
-    accent: "teal",
+    accent: "peach",
   },
   {
     id: "descubra-os-sentidos",
     name: "Descubra os Sentidos",
-    category: "Materiais & Social",
+    category: "Materiais & Imprensa",
     badge: "26 Páginas Imprimíveis",
     summary:
       "Jogo pedagógico de associação com 17 atividades visuais sensoriais prontas para imprimir, recortar e aplicar em casa ou no consultório.",
@@ -424,29 +427,29 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
   {
     id: "colecao-apostilas",
     name: "Coleção Margareth Almeida",
-    category: "Materiais & Social",
+    category: "Materiais & Imprensa",
     badge: "Catálogo de Apostilas",
     summary:
       "Acervo completo de apostilas pedagógicas e terapêuticas acessíveis para pais, professores e profissionais de apoio escolar.",
     ctaLabel: "Explorar apostilas",
     url: "https://apostila-promo.nexaclouds.online/",
-    accent: "gold",
+    accent: "peach",
   },
   {
     id: "pranchas-caa",
     name: "Pranchas Pedagógicas CAA",
-    category: "Materiais & Social",
+    category: "Materiais & Imprensa",
     badge: "Recurso Gratuito",
     summary:
       "Pranchas interativas e cartões de pareamento prontos para estimular a comunicação funcional de crianças não verbais ou com atraso na fala.",
     ctaLabel: "Acessar pranchas",
     url: "https://www.caaneuro.online/prancha",
-    accent: "sage",
+    accent: "navy",
   },
   {
     id: "artigos-imprensa",
     name: "Portal de Artigos & Imprensa",
-    category: "Materiais & Social",
+    category: "Materiais & Imprensa",
     badge: "10 Publicações",
     summary:
       "Reunião das colunas e matérias assinadas por Margareth Almeida em portais e revistas nacionais sobre TEA, TDAH, comportamento e desenvolvimento infantil.",
@@ -455,15 +458,15 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
     accent: "navy",
   },
   {
-    id: "nucleo-afetar",
-    name: "Programa Núcleo Afetar",
-    category: "Materiais & Social",
-    badge: "Projeto Social · Santos",
+    id: "br-terapeutas",
+    name: "Perfil BR Terapeutas",
+    category: "Materiais & Imprensa",
+    badge: "Avaliações Verificadas",
     summary:
-      "Iniciativa social cofundada por Margareth em Santos para ampliar o acesso de famílias da Baixada Santista ao acompanhamento educacional e inclusivo.",
-    ctaLabel: "Conhecer o Núcleo Afetar",
-    url: "https://www.nucleoafetar.com.br/",
-    accent: "teal",
+      "Página profissional verificada de Margareth Almeida na plataforma BR Terapeutas com credenciais, especialidades e relatos de famílias.",
+    ctaLabel: "Ver perfil verificado",
+    url: "https://www.brterapeutas.com.br/minhapagina/praia-grande/neuropsicopedagogia/5299",
+    accent: "terra",
   },
 ];
 
@@ -555,14 +558,14 @@ export interface FaqItem {
 
 export const LOCAL_FAQS: FaqItem[] = [
   {
-    question: "Por que procurar uma psicopedagoga se meu filho já faz reforço escolar?",
+    question: "O que faz uma neuropsicopedagoga e por que meu filho pode precisar desse atendimento?",
     answer:
-      "O reforço escolar revisa o conteúdo de uma matéria específica, como matemática ou português. Já a psicopedagogia e a neuropsicopedagogia investigam como o cérebro da criança processa atenção, memória, linguagem, percepção e funções executivas. Quando a causa real do bloqueio é identificada, a criança para de apenas decorar para a prova e ganha autonomia duradoura.",
+      "A neuropsicopedagoga une neurociências, psicologia cognitiva e pedagogia para avaliar e intervir diretamente em como o cérebro aprende. Em vez de repetir conteúdos escolares, o atendimento neuropsicopedagógico investiga atenção, memória, linguagem, percepção e funções executivas, tratando a causa real dos bloqueios para que a criança ganhe autonomia duradoura.",
   },
   {
-    question: "Preciso ter laudo médico de autismo ou TDAH para agendar consulta em Santos?",
+    question: "Preciso ter laudo médico de autismo ou TDAH para agendar atendimento em Santos?",
     answer:
-      "Não. A avaliação e o acompanhamento neuropsicopedagógico podem começar assim que a família ou a escola percebem sinais de dificuldade na alfabetização, leitura, escrita, matemática, atenção ou organização, com ou sem laudo fechado. Quando há indícios que pedem avaliação médica ou terapêutica complementar, a família recebe orientação clara.",
+      "Não. A avaliação e o atendimento neuropsicopedagógico podem começar assim que a família ou a escola percebem sinais de dificuldade na alfabetização, leitura, escrita, matemática, atenção ou organização, com ou sem laudo fechado. Quando há indícios que pedem avaliação médica ou terapêutica complementar, a família recebe orientação clara.",
   },
   {
     question: "Onde fica o consultório presencial de Margareth Almeida em Santos?",
@@ -572,12 +575,12 @@ export const LOCAL_FAQS: FaqItem[] = [
   {
     question: "Qual a diferença entre psicopedagoga e neuropsicopedagoga?",
     answer:
-      "Ambas atuam sobre os processos de aprendizagem, mas a neuropsicopedagogia integra os conhecimentos da pedagogia e da psicologia cognitiva às descobertas das neurociências. Isso permite mapear funções cognitivas como memória operacional, atenção sustentada e autorregulação, estruturando intervenções precisas especialmente em casos de TEA, TDAH, dislexia e discalculia.",
+      "A neuropsicopedagogia integra os conhecimentos da pedagogia e da psicologia cognitiva às descobertas das neurociências aplicadas à aprendizagem. Isso permite mapear funções cognitivas como memória operacional, atenção sustentada, linguagem e autorregulação, estruturando atendimentos clínicos precisos especialmente em casos de TEA, TDAH, dislexia e discalculia.",
   },
   {
-    question: "A partir de qual idade posso levar meu filho para avaliação psicopedagógica?",
+    question: "A partir de qual idade posso levar meu filho para avaliação neuropsicopedagógica?",
     answer:
-      "Sinais precoces podem ser observados já na Educação Infantil (entre 4 e 5 anos), especialmente em linguagem, atenção, coordenação motora e interesse pelas letras. No Ensino Fundamental e na adolescência, o acompanhamento ajuda tanto na alfabetização quanto na organização de estudos, interpretação de textos e autoconfiança escolar.",
+      "Sinais precoces podem ser observados já na Educação Infantil (entre 4 e 5 anos), especialmente em linguagem, atenção, coordenação motora e interesse pelas letras. No Ensino Fundamental e na adolescência, o atendimento neuropsicopedagógico apoia tanto na alfabetização quanto na organização de estudos, interpretação de textos e autoconfiança.",
   },
   {
     question: "Como funciona o primeiro contato e o agendamento pelo WhatsApp?",
@@ -585,11 +588,11 @@ export const LOCAL_FAQS: FaqItem[] = [
       "Basta clicar no botão de WhatsApp desta página para falar diretamente pelo número (13) 97814-1244. Você conta brevemente a idade do seu filho, a cidade onde mora e o que tem observado em casa ou na escola. A partir dessa primeira conversa, alinhamos os horários disponíveis para a escuta inicial presencial na Av. Ana Costa, 79A.",
   },
   {
-    question: "O atendimento substitui médico neuropediatra, psicólogo ou fonoaudiólogo?",
+    question: "O atendimento neuropsicopedagógico substitui médico neuropediatra, psicólogo ou fonoaudiólogo?",
     answer:
-      "Não. A psicopedagogia e a neuropsicopedagogia têm atuação educacional e clínica focada na aprendizagem e no neurodesenvolvimento escolar. Elas caminham de forma complementar à equipe de saúde (neuropediatra, psicólogo, fonoaudiólogo e terapeuta ocupacional), trocando relatórios e estratégias quando necessário.",
+      "Não. A neuropsicopedagogia atua especificamente sobre os processos cognitivos de aprendizagem, neurodesenvolvimento e orientação familiar. Ela caminha de forma complementar à equipe multidisciplinar (neuropediatra, psicólogo, fonoaudiólogo e terapeuta ocupacional), trocando relatórios e estratégias quando necessário.",
   },
 ];
 
 export const SCOPE_ETHICAL_NOTICE =
-  "O atendimento psicopedagógico e neuropsicopedagógico atua sobre os processos de aprendizagem, desenvolvimento cognitivo-pedagógico e orientação familiar. Não emite diagnóstico médico (CID) nem substitui consultas com neuropediatra, psiquiatra, psicólogo clínico ou fonoaudiólogo.";
+  "O atendimento neuropsicopedagógico atua sobre os processos de aprendizagem, avaliação e intervenção cognitivo-pedagógica e orientação familiar. Não emite diagnóstico médico (CID) nem substitui consultas com neuropediatra, psiquiatra, psicólogo clínico ou fonoaudiólogo.";

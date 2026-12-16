@@ -38,12 +38,12 @@ export function ParentSelfCheck() {
 
   const customWhatsAppMessage =
     count === 0
-      ? "Olá, Margareth! Gostaria de entender se meu filho precisa de avaliação psicopedagógica presencial em Santos."
+      ? "Olá, Margareth! Gostaria de entender se meu filho precisa de atendimento neuropsicopedagógico presencial em Santos."
       : `Olá, Margareth! Fiz o checklist na sua página e reconheci ${count} sinal(is) no meu filho:\n${selectedItems
           .map((s) => `- ${s.statement}`)
           .join(
             "\n"
-          )}\n\nGostaria de saber sobre a avaliação presencial na Av. Ana Costa, 79A, em Santos.`;
+          )}\n\nGostaria de saber sobre o atendimento neuropsicopedagógico presencial na Av. Ana Costa, 79A, em Santos.`;
 
   return (
     <section
@@ -54,7 +54,7 @@ export function ParentSelfCheck() {
       <div className="container">
         <div style={{ maxWidth: 740 }}>
           <h2 id="selfcheck-heading" className="section-h2">
-            Como saber se chegou a hora de procurar uma <em>psicopedagoga?</em>
+            Como saber se chegou a hora de passar em uma <em>neuropsicopedagoga?</em>
           </h2>
           <p className="section-lead">
             Você não precisa ter laudo médico nem saber o nome técnico do que
@@ -103,18 +103,18 @@ export function ParentSelfCheck() {
               <ul className="summary-selected-list">
                 {selectedItems.slice(0, 4).map((item) => (
                   <li key={item.id}>
-                    <Check
-                      size={16}
-                      weight="bold"
-                      color="#E8A060"
-                      style={{ flexShrink: 0, marginTop: 3 }}
-                      aria-hidden="true"
-                    />
+                <Check
+                  size={16}
+                  weight="bold"
+                  color="#E18F64"
+                  style={{ flexShrink: 0, marginTop: 3 }}
+                  aria-hidden="true"
+                />
                     <span>{item.statement}</span>
                   </li>
                 ))}
                 {count > 4 && (
-                  <li style={{ color: "#E8A060", fontWeight: 600 }}>
+                  <li style={{ color: "#E18F64", fontWeight: 600 }}>
                     + {count - 4} outro(s) ponto(s) incluídos na mensagem
                   </li>
                 )}

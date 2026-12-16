@@ -20,13 +20,13 @@ export function FaqAccordion() {
               Dúvidas frequentes de famílias em <em>Santos e Litoral</em>
             </h2>
             <p className="section-lead">
-              Respostas diretas para quem busca entender pela primeira vez o
-              trabalho da psicopedagoga e da neuropsicopedagoga.
+              Respostas diretas para quem busca entender pela primeira vez como
+              funciona o atendimento neuropsicopedagógico.
             </p>
             <div style={{ marginTop: 28 }}>
               <a
                 href={buildWhatsAppUrl(
-                  "Olá, Margareth! Tenho uma dúvida sobre o atendimento psicopedagógico presencial em Santos."
+                  "Olá, Margareth! Tenho uma dúvida sobre o atendimento neuropsicopedagógico presencial em Santos."
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

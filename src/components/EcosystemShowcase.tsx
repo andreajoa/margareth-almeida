@@ -1,14 +1,14 @@
 "use client";
 
-import { useState } from "react";
+import { type MouseEvent, useState } from "react";
 import {
   ArrowUpRight,
   BookBookmark,
   Brain,
   DeviceMobile,
-  HandHeart,
   Newspaper,
   PuzzlePiece,
+  SealCheck,
   Storefront,
 } from "@phosphor-icons/react";
 import {
@@ -39,7 +39,7 @@ function renderProjectVisual(project: MargarethProject) {
   else if (project.id === "neurotriagem") IconComp = Brain;
   else if (project.id === "colecao-apostilas") IconComp = BookBookmark;
   else if (project.id === "artigos-imprensa") IconComp = Newspaper;
-  else if (project.id === "nucleo-afetar") IconComp = HandHeart;
+  else if (project.id === "br-terapeutas") IconComp = SealCheck;
 
   return (
     <div
@@ -61,12 +61,26 @@ const FILTERS: FilterValue[] = [
   "Todos",
   "Ferramentas & Loja",
   "Livros & eBooks",
-  "Materiais & Social",
+  "Materiais & Imprensa",
 ];
 
 export function EcosystemShowcase() {
   const [activeFilter, setActiveFilter] = useState<FilterValue>("Todos");
   const [showAllPress, setShowAllPress] = useState(false);
+
+  const handleCardTilt = (e: MouseEvent<HTMLAnchorElement>) => {
+    const el = e.currentTarget;
+    const rect = el.getBoundingClientRect();
+    const rx = ((e.clientY - rect.top) / rect.height - 0.5) * -7;
+    const ry = ((e.clientX - rect.left) / rect.width - 0.5) * 7;
+    el.style.transform = `perspective(900px) rotateX(${rx.toFixed(
+      2
+    )}deg) rotateY(${ry.toFixed(2)}deg) translateY(-5px)`;
+  };
+
+  const handleCardReset = (e: MouseEvent<HTMLAnchorElement>) => {
+    e.currentTarget.style.transform = "";
+  };
 
   const visibleProjects =
     activeFilter === "Todos"
@@ -92,7 +106,7 @@ export function EcosystemShowcase() {
             <p className="section-lead">
               Além do consultório presencial em Santos, Margareth desenvolve
               aplicativos gratuitos, livros infantis, guias para pais, brinquedos
-              curados e projetos sociais de educação inclusiva.
+              curados e artigos na imprensa nacional sobre neurodesenvolvimento.
             </p>
           </div>
 
@@ -125,6 +139,8 @@ export function EcosystemShowcase() {
               href={project.url}
               target="_blank"
               rel="noopener noreferrer"
+              onMouseMove={handleCardTilt}
+              onMouseLeave={handleCardReset}
               className={`project-card${
                 project.highlight ? " project-card--featured" : ""
               }`}
@@ -168,7 +184,7 @@ export function EcosystemShowcase() {
               <Newspaper
                 size={28}
                 weight="duotone"
-                color="#A64B2A"
+                color="#BB4911"
                 aria-hidden="true"
               />
               <div>

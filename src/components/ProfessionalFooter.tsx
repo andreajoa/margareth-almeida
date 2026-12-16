@@ -50,7 +50,7 @@ export function ProfessionalFooter() {
               Margareth <em>Almeida</em>
             </div>
             <p className="footer-brand-role">
-              Psicopedagoga e Neuropsicopedagoga
+              Neuropsicopedagoga · Atendimento Clínico
             </p>
             <p className="footer-brand-bio">
               {PROFESSIONAL.tagline} Pós-graduada em Neuropsicopedagogia,
@@ -91,7 +91,7 @@ export function ProfessionalFooter() {
             <h3 className="footer-col-heading">Navegação</h3>
             <ul className="footer-link-list">
               <li>
-                <a href="#por-que-procurar">Por que uma psicopedagoga?</a>
+                <a href="#por-que-procurar">Por que uma neuropsicopedagoga?</a>
               </li>
               <li>
                 <a href="#quebra-cabeca">Experiência 3D da Aprendizagem</a>
@@ -156,7 +156,7 @@ export function ProfessionalFooter() {
                 <MapPin
                   size={18}
                   weight="fill"
-                  color="#E8A060"
+                  color="#E18F64"
                   style={{ flexShrink: 0, marginTop: 3 }}
                   aria-hidden="true"
                 />
@@ -177,7 +177,7 @@ export function ProfessionalFooter() {
                   display: "inline-flex",
                   alignItems: "center",
                   gap: 8,
-                  color: "#58C59A",
+                  color: "#FBECDF",
                   fontWeight: 700,
                 }}
               >
@@ -194,7 +194,7 @@ export function ProfessionalFooter() {
                     display: "inline-flex",
                     alignItems: "center",
                     gap: 6,
-                    color: "#E8A060",
+                    color: "#E18F64",
                     fontWeight: 600,
                   }}
                 >
@@ -209,7 +209,7 @@ export function ProfessionalFooter() {
                     display: "inline-flex",
                     alignItems: "center",
                     gap: 6,
-                    color: "#E8A060",
+                    color: "#E18F64",
                     fontWeight: 600,
                   }}
                 >
@@ -225,7 +225,7 @@ export function ProfessionalFooter() {
 
         <div className="footer-bottom-bar">
           <span>
-            © 2026 Margareth Almeida · Psicopedagogia e Neuropsicopedagogia em
+            © 2026 Margareth Almeida · Atendimento Neuropsicopedagógico em
             Santos e Litoral de SP.
           </span>
           <span>@neuromargarethapoio</span>

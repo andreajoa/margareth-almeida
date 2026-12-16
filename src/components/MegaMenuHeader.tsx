@@ -21,8 +21,8 @@ type OpenMenu = "psicopedagogia" | "projetos" | null;
 
 const PSICOPEDAGOGIA_ITEMS = [
   {
-    title: "Por que procurar uma psicopedagoga?",
-    desc: "Diferença prática entre reforço escolar e investigação neuropsicopedagógica.",
+    title: "Por que passar em uma neuropsicopedagoga?",
+    desc: "Entenda o papel da neuropsicopedagogia e o que muda com o atendimento especializado.",
     href: "#por-que-procurar",
   },
   {
@@ -37,7 +37,7 @@ const PSICOPEDAGOGIA_ITEMS = [
   },
   {
     title: "Como funciona o atendimento",
-    desc: "As 5 etapas presenciais: da escuta familiar à parceria com a escola.",
+    desc: "As 5 etapas presenciais: da escuta familiar à intervenção individualizada.",
     href: "#como-funciona",
   },
 ] as const;
@@ -81,7 +81,7 @@ export function MegaMenuHeader() {
     (p) => p.category === "Livros & eBooks"
   );
   const materialsProjects = MARGARETH_PROJECTS.filter(
-    (p) => p.category === "Materiais & Social"
+    (p) => p.category === "Materiais & Imprensa"
   );
 
   useEffect(() => {
@@ -150,7 +150,7 @@ export function MegaMenuHeader() {
           <a
             href="#inicio"
             className="brand-mark"
-            aria-label="Margareth Almeida, Psicopedagoga e Neuropsicopedagoga em Santos"
+            aria-label="Margareth Almeida, Neuropsicopedagoga em Santos"
           >
             <span className="brand-emblem" aria-hidden="true">
               MA
@@ -159,7 +159,7 @@ export function MegaMenuHeader() {
               <span className="brand-name">
                 Margareth <em>Almeida</em>
               </span>
-              <span className="brand-sub">Psicopedagogia · Santos SP</span>
+              <span className="brand-sub">Neuropsicopedagogia · Santos SP</span>
             </span>
           </a>
 
@@ -175,7 +175,7 @@ export function MegaMenuHeader() {
                 aria-controls={psicoPanelId}
                 onClick={() => handleTriggerClick("psicopedagogia")}
               >
-                <span>Psicopedagogia</span>
+                <span>Neuropsicopedagogia</span>
                 <CaretDown size={14} weight="bold" className="nav-chevron" />
               </button>
             </div>
@@ -262,7 +262,7 @@ export function MegaMenuHeader() {
           id={psicoPanelId}
           className="mega-panel"
           role="region"
-          aria-label="Menu Psicopedagogia"
+          aria-label="Menu Neuropsicopedagogia"
           onMouseEnter={clearHoverTimer}
           onMouseLeave={scheduleClose}
         >
@@ -314,8 +314,8 @@ export function MegaMenuHeader() {
                 className="mega-item-badge"
                 style={{
                   alignSelf: "flex-start",
-                  background: "rgba(232,160,96,0.2)",
-                  color: "#E8A060",
+                  background: "rgba(225,143,100,0.22)",
+                  color: "#E18F64",
                 }}
               >
                 Atendimento Presencial
@@ -420,7 +420,7 @@ export function MegaMenuHeader() {
             </div>
 
             <div>
-              <p className="mega-col-title">Materiais, Imprensa &amp; Social</p>
+              <p className="mega-col-title">Materiais &amp; Imprensa</p>
               <ul className="mega-list">
                 {materialsProjects.map((project) => (
                   <li key={project.id}>
@@ -482,7 +482,7 @@ export function MegaMenuHeader() {
           aria-label="Menu de navegação"
         >
           <div>
-            <p className="mobile-section-title">Psicopedagogia em Santos</p>
+            <p className="mobile-section-title">Neuropsicopedagogia em Santos</p>
             <div className="mobile-nav-grid">
               {PSICOPEDAGOGIA_ITEMS.map((item) => (
                 <a

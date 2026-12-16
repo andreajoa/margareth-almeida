@@ -29,7 +29,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#09274B",
+  themeColor: "#102D47",
   width: "device-width",
   initialScale: 1,
 };
@@ -37,21 +37,21 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title:
-    "Margareth Almeida | Psicopedagoga e Neuropsicopedagoga em Santos (Av. Ana Costa, 79A)",
+    "Margareth Almeida | Neuropsicopedagoga em Santos (Av. Ana Costa, 79A)",
   description:
-    "Atendimento psicopedagógico e neuropsicopedagógico presencial em Santos, na Av. Ana Costa, 79A (Vila Mathias), para crianças e famílias de toda a Baixada Santista e Litoral de SP. Entenda quando procurar uma psicopedagoga.",
+    "Atendimento neuropsicopedagógico presencial em Santos, na Av. Ana Costa, 79A (Vila Mathias), para crianças, adolescentes e famílias de toda a Baixada Santista e Litoral de SP.",
   keywords: [
-    "psicopedagoga em Santos",
     "neuropsicopedagoga em Santos",
-    "psicopedagoga Baixada Santista",
-    "psicopedagoga Litoral de São Paulo",
-    "psicopedagoga Vila Mathias Santos",
-    "psicopedagoga Avenida Ana Costa Santos",
+    "atendimento neuropsicopedagógico Santos",
+    "neuropsicopedagoga Baixada Santista",
+    "neuropsicopedagoga Litoral de São Paulo",
+    "neuropsicopedagoga Vila Mathias Santos",
+    "neuropsicopedagoga Avenida Ana Costa Santos",
     "Margareth Almeida neuropsicopedagoga",
+    "psicopedagoga em Santos",
     "dificuldade de aprendizagem Santos",
-    "psicopedagoga autismo TEA TDAH Santos",
+    "neuropsicopedagoga autismo TEA TDAH Santos",
     "avaliação neuropsicopedagógica Santos SP",
-    "diferença entre reforço escolar e psicopedagogia",
   ],
   authors: [{ name: PROFESSIONAL.name, url: SITE_URL }],
   creator: PROFESSIONAL.name,
@@ -66,25 +66,25 @@ export const metadata: Metadata = {
     type: "website",
     locale: "pt_BR",
     url: `${SITE_URL}/`,
-    siteName: "Margareth Almeida · Psicopedagogia e Neuropsicopedagogia",
+    siteName: "Margareth Almeida · Neuropsicopedagogia em Santos",
     title:
-      "Margareth Almeida | Psicopedagoga e Neuropsicopedagoga em Santos e Litoral de SP",
+      "Margareth Almeida | Neuropsicopedagoga em Santos e Litoral de SP",
     description:
-      "Entenda por que e quando procurar uma psicopedagoga. Atendimento presencial na Av. Ana Costa, 79A, Vila Mathias, Santos, SP.",
+      "Entenda como funciona o atendimento neuropsicopedagógico presencial na Av. Ana Costa, 79A, Vila Mathias, Santos, SP.",
     images: [
       {
         url: "/images/margareth/margareth-almeida.webp",
         width: 800,
         height: 1000,
-        alt: "Margareth Almeida, Psicopedagoga e Neuropsicopedagoga em Santos",
+        alt: "Margareth Almeida, Neuropsicopedagoga em Santos",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Margareth Almeida | Psicopedagoga em Santos (Av. Ana Costa, 79A)",
+    title: "Margareth Almeida | Neuropsicopedagoga em Santos (Av. Ana Costa, 79A)",
     description:
-      "Ciência e afeto para dificuldades de aprendizagem, TEA, TDAH e alfabetização em Santos e todo o Litoral de São Paulo.",
+      "Atendimento neuropsicopedagógico com ciência e afeto para dificuldades de aprendizagem, TEA, TDAH e alfabetização em Santos e Litoral de SP.",
     images: ["/images/margareth/margareth-almeida.webp"],
   },
   robots: {
@@ -113,7 +113,7 @@ function buildStructuredData() {
       {
         "@type": ["LocalBusiness", "EducationalOrganization"],
         "@id": `${SITE_URL}/#consultorio`,
-        name: "Margareth Almeida · Psicopedagogia e Neuropsicopedagogia em Santos",
+        name: "Margareth Almeida · Atendimento Neuropsicopedagógico em Santos",
         description: PROFESSIONAL.bio,
         url: `${SITE_URL}/`,
         image: `${SITE_URL}/images/margareth/margareth-almeida.webp`,

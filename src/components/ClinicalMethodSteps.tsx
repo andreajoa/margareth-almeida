@@ -1,8 +1,12 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { CheckCircle } from "@phosphor-icons/react";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { CheckCircle, Quotes } from "@phosphor-icons/react";
 import { CLINICAL_STEPS, PROFESSIONAL } from "@/data/margarethData";
+
+gsap.registerPlugin(ScrollTrigger);
 
 export function ClinicalMethodSteps() {
   const timelineRef = useRef<HTMLDivElement>(null);
@@ -40,7 +44,28 @@ export function ClinicalMethodSteps() {
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll, { passive: true });
 
+    const ctx = gsap.context(() => {
+      gsap.utils.toArray<HTMLElement>(".timeline-step-card").forEach((card) => {
+        gsap.fromTo(
+          card,
+          { x: 28, opacity: 0.3 },
+          {
+            x: 0,
+            opacity: 1,
+            duration: 0.55,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: card,
+              start: "top 95%",
+              once: true,
+            },
+          }
+        );
+      });
+    }, timelineRef);
+
     return () => {
+      ctx.revert();
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
       if (rafId) cancelAnimationFrame(rafId);
@@ -58,30 +83,46 @@ export function ClinicalMethodSteps() {
           <div className="about-sticky-col">
             <div>
               <h2 id="method-heading" className="section-h2">
-                Conheça <em>Margareth Almeida</em> e o percurso presencial
+                Conheça <em>Margareth Almeida</em> e o atendimento presencial
               </h2>
               <p className="about-bio-copy" style={{ marginTop: 16 }}>
                 {PROFESSIONAL.bio}
               </p>
             </div>
 
-            <div className="about-portrait-card">
-              <img
-                src="/images/margareth/margareth-recorte.webp"
-                alt="Retrato de Margareth Almeida, Psicopedagoga e Neuropsicopedagoga"
-                width={520}
-                height={620}
-                loading="lazy"
+            <div className="about-quote-card">
+              <Quotes
+                size={34}
+                weight="duotone"
+                color="#E18F64"
+                aria-hidden="true"
               />
+              <blockquote>{PROFESSIONAL.tagline}</blockquote>
+              <div className="about-quote-author">
+                <img
+                  src="/images/margareth/perfil.jpg"
+                  alt="Margareth Almeida, Neuropsicopedagoga"
+                  width={48}
+                  height={48}
+                  loading="lazy"
+                />
+                <div>
+                  <strong>Margareth Almeida</strong>
+                  <span>Neuropsicopedagoga · @neuromargarethapoio</span>
+                </div>
+              </div>
             </div>
 
-            <ul className="credentials-list" aria-label="Formação acadêmica e experiência">
+            <ul
+              className="credentials-list"
+              aria-label="Formação acadêmica e experiência"
+            >
               {PROFESSIONAL.credentials.map((cred) => (
                 <li key={cred}>
                   <CheckCircle
                     size={18}
                     weight="fill"
-                    color="#A64B2A"
+                    color="#BB4911"
                     style={{ flexShrink: 0 }}
                     aria-hidden="true"
                   />
