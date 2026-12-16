@@ -207,6 +207,7 @@ export function PuzzleScrollStage() {
 
   const progressRef = useRef<number>(0);
   const manualTargetRef = useRef<number | null>(null);
+  const scrollTriggerRef = useRef<ScrollTrigger | null>(null);
   const [activeIndex, setActiveIndex] = useState<number>(0);
   const [webglReady, setWebglReady] = useState<boolean>(true);
   const [assembled, setAssembled] = useState<boolean>(false);
@@ -394,7 +395,7 @@ export function PuzzleScrollStage() {
     const isDesktop = window.innerWidth >= 980;
     const ctx = gsap.context(() => {
       if (isDesktop && outerRef.current && pinRef.current) {
-        ScrollTrigger.create({
+        scrollTriggerRef.current = ScrollTrigger.create({
           trigger: outerRef.current,
           start: "top top",
           end: "+=190%",
@@ -407,7 +408,7 @@ export function PuzzleScrollStage() {
           },
         });
       } else if (outerRef.current) {
-        ScrollTrigger.create({
+        scrollTriggerRef.current = ScrollTrigger.create({
           trigger: outerRef.current,
           start: "top 75%",
           end: "bottom 40%",
@@ -559,7 +560,10 @@ export function PuzzleScrollStage() {
         manualTargetRef.current !== null
           ? manualTargetRef.current
           : progressRef.current;
-      displayProgress += (target - displayProgress) * 0.16;
+      displayProgress += (target - displayProgress) * 0.28;
+      if (Math.abs(target - displayProgress) < 0.004) {
+        displayProgress = target;
+      }
       applyVisualState(displayProgress, elapsed);
 
       if (renderer && displayProgress < 0.96) {
@@ -583,9 +587,15 @@ export function PuzzleScrollStage() {
 
   const handleJumpPiece = (idx: number) => {
     const targetProgress =
-      idx === PUZZLE_PIECES.length - 1 ? 0.98 : (idx + 0.65) / PUZZLE_PIECES.length;
+      idx === PUZZLE_PIECES.length - 1 ? 0.99 : (idx + 0.65) / PUZZLE_PIECES.length;
     manualTargetRef.current = targetProgress;
+    progressRef.current = targetProgress;
     setActiveIndex(idx);
+    const st = scrollTriggerRef.current;
+    if (st && window.innerWidth >= 980) {
+      const targetY = st.start + (st.end - st.start) * targetProgress;
+      window.scrollTo({ top: targetY, behavior: "smooth" });
+    }
   };
 
   return (
