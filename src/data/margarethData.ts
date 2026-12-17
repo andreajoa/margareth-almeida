@@ -48,7 +48,7 @@ export const SOCIAL_LINKS = {
   instagram: "https://www.instagram.com/neuromargarethapoio/",
   tiktok: "https://www.tiktok.com/@neuromargarethapoio",
   threads: "https://www.threads.com/@neuromargarethapoio",
-  linkHub: "https://link-margareth.nexaclouds.online/",
+  linkHub: "https://link-margareth.neuromargareth.com.br/",
   brTerapeutas:
     "https://www.brterapeutas.com.br/minhapagina/praia-grande/neuropsicopedagogia/5299",
 } as const;
@@ -362,7 +362,7 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
     summary:
       "Questionário estruturado online para apoiar pais e educadores na observação inicial de sinais do neurodesenvolvimento antes de agendar uma avaliação completa.",
     ctaLabel: "Fazer triagem online",
-    url: "https://teste-triagem.nexaclouds.online/",
+    url: "https://teste-triagem.neuromargareth.com.br/",
     accent: "peach",
   },
   {
@@ -386,7 +386,7 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
     summary:
       "eBook prático para compreender por que as crises acontecem, reduzir a culpa materna e paterna e agir com segurança emocional nos momentos difíceis.",
     ctaLabel: "Conhecer o guia",
-    url: "https://margarethebook.nexaclouds.online/",
+    url: "https://margarethebook.neuromargareth.com.br/",
     cover: "/images/covers/nao-era-falta-de-amor-3d.webp",
     accent: "navy",
   },
@@ -398,7 +398,7 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
     summary:
       "Coletânea com 20 atividades práticas para construir quatro tipos de atenção e fortalecer a autoconfiança em crianças com TDAH com leveza e vínculo.",
     ctaLabel: "Ver eBook prático",
-    url: "https://pequenos-gigantes-ebook.nexaclouds.online/",
+    url: "https://pequenos-gigantes-ebook.neuromargareth.com.br/",
     cover: "/images/covers/pequenos-gigantes.webp",
     accent: "navy",
   },
@@ -410,7 +410,7 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
     summary:
       "História ilustrada sobre neurodiversidade na infância, criada para acolher crianças sensíveis e explicar diferenças de forma doce em casa e na escola.",
     ctaLabel: "Conhecer a história",
-    url: "https://mundo-colorido-de-leo.nexaclouds.online/",
+    url: "https://mundo-colorido-de-leo.neuromargareth.com.br/",
     cover: "/images/covers/mundo-colorido-de-leo.webp",
     accent: "peach",
   },
@@ -422,7 +422,7 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
     summary:
       "Jogo pedagógico de associação com 17 atividades visuais sensoriais prontas para imprimir, recortar e aplicar em casa ou no consultório.",
     ctaLabel: "Ver material visual",
-    url: "https://descobrindo-os-cinco-sentidos.nexaclouds.online/",
+    url: "https://descobrindo-os-cinco-sentidos.neuromargareth.com.br/",
     cover: "/images/covers/descubra-os-sentidos-3d.webp",
     accent: "terra",
   },
@@ -434,7 +434,7 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
     summary:
       "Acervo completo de apostilas pedagógicas e terapêuticas acessíveis para pais, professores e profissionais de apoio escolar.",
     ctaLabel: "Explorar apostilas",
-    url: "https://apostila-promo.nexaclouds.online/",
+    url: "https://apostila-promo.neuromargareth.com.br/",
     accent: "peach",
   },
   {
@@ -456,7 +456,7 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
     summary:
       "Reunião das colunas e matérias assinadas por Margareth Almeida em portais e revistas nacionais sobre TEA, TDAH, comportamento e desenvolvimento infantil.",
     ctaLabel: "Ler publicações",
-    url: "https://materia-neuropsicopedagoga.nexaclouds.online/",
+    url: "https://materia-neuropsicopedagoga.neuromargareth.com.br/",
     accent: "navy",
   },
   {
