@@ -23,22 +23,22 @@ const PSICOPEDAGOGIA_ITEMS = [
   {
     title: "Por que passar em uma neuropsicopedagoga?",
     desc: "Entenda o papel da neuropsicopedagogia e o que muda com o atendimento especializado.",
-    href: "#por-que-procurar",
+    href: "/#por-que-procurar",
   },
   {
     title: "Quebra-Cabeça 3D da Aprendizagem",
     desc: "Veja como as peças cognitivas e emocionais se unem para a criança florescer.",
-    href: "#quebra-cabeca",
+    href: "/#quebra-cabeca",
   },
   {
     title: "Sinais na prática (Autoavaliação)",
     desc: "Marque o que observa em casa ou na escola e receba orientação no WhatsApp.",
-    href: "#sinais",
+    href: "/#sinais",
   },
   {
     title: "Como funciona o atendimento",
     desc: "As 5 etapas presenciais: da escuta familiar à intervenção individualizada.",
-    href: "#como-funciona",
+    href: "/#como-funciona",
   },
 ] as const;
 
@@ -46,22 +46,22 @@ const FOCUS_AREAS = [
   {
     title: "Alfabetização, Leitura e Escrita",
     desc: "Troca de letras, leitura lenta, dislexia e bloqueios escolares.",
-    href: "#sinais",
+    href: "/#sinais",
   },
   {
     title: "TEA (Autismo) e TDAH",
     desc: "Apoio especializado com pós-graduação em ABA e Educação Inclusiva.",
-    href: "#como-funciona",
+    href: "/#como-funciona",
   },
   {
     title: "Consultório na Av. Ana Costa, 79A",
     desc: "Atendimento presencial na Vila Mathias, Santos, para todo o Litoral de SP.",
-    href: "#localizacao",
+    href: "/#localizacao",
   },
   {
     title: "Perguntas Frequentes",
     desc: "Respostas claras sobre laudo, idades atendidas e agendamento.",
-    href: "#duvidas",
+    href: "/#duvidas",
   },
 ] as const;
 
@@ -148,7 +148,7 @@ export function MegaMenuHeader() {
       <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
         <div className="header-inner">
           <a
-            href="#inicio"
+            href="/#inicio"
             className="brand-mark"
             aria-label="Margareth Almeida, Neuropsicopedagoga em Santos"
           >
@@ -197,7 +197,7 @@ export function MegaMenuHeader() {
             </div>
 
             <a
-              href="#localizacao"
+              href="/#localizacao"
               className="nav-link"
               onMouseEnter={() => setOpenMenu(null)}
             >
@@ -205,7 +205,7 @@ export function MegaMenuHeader() {
             </a>
 
             <a
-              href="#como-funciona"
+              href="/#como-funciona"
               className="nav-link"
               onMouseEnter={() => setOpenMenu(null)}
             >
@@ -213,7 +213,7 @@ export function MegaMenuHeader() {
             </a>
 
             <a
-              href="#duvidas"
+              href="/#duvidas"
               className="nav-link"
               onMouseEnter={() => setOpenMenu(null)}
             >
@@ -461,7 +461,7 @@ export function MegaMenuHeader() {
               </div>
               <div className="mega-feature-actions">
                 <a
-                  href="#ecossistema"
+                  href="/#ecossistema"
                   className="btn btn-gold btn-sm"
                   onClick={() => setOpenMenu(null)}
                 >
@@ -496,7 +496,7 @@ export function MegaMenuHeader() {
                 </a>
               ))}
               <a
-                href="#localizacao"
+                href="/#localizacao"
                 className="mobile-nav-link"
                 onClick={() => setMobileOpen(false)}
               >
@@ -504,7 +504,7 @@ export function MegaMenuHeader() {
                 <MapPin size={16} weight="fill" />
               </a>
               <a
-                href="#ecossistema"
+                href="/#ecossistema"
                 className="mobile-nav-link"
                 onClick={() => setMobileOpen(false)}
               >
@@ -512,7 +512,7 @@ export function MegaMenuHeader() {
                 <ArrowRight size={16} weight="bold" />
               </a>
               <a
-                href="#duvidas"
+                href="/#duvidas"
                 className="mobile-nav-link"
                 onClick={() => setMobileOpen(false)}
               >

@@ -15,6 +15,7 @@ import { ClinicalMethodSteps } from "@/components/ClinicalMethodSteps";
 import { EcosystemShowcase } from "@/components/EcosystemShowcase";
 import { SantosLocationMap } from "@/components/SantosLocationMap";
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { RegionalLinks } from "@/components/RegionalLinks";
 import { ProfessionalFooter } from "@/components/ProfessionalFooter";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 
@@ -93,6 +94,7 @@ export default function HomePage() {
         <ClinicalMethodSteps />
         <EcosystemShowcase />
         <SantosLocationMap />
+        <RegionalLinks />
         <FaqAccordion />
       </main>
 
