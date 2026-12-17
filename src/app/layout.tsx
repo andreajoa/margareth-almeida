@@ -11,6 +11,7 @@ import {
   SITE_URL,
   SOCIAL_LINKS,
   WHATSAPP_DISPLAY,
+  CONTACT_EMAIL,
 } from "@/data/margarethData";
 
 const cormorant = Cormorant_Garamond({
@@ -118,6 +119,7 @@ function buildStructuredData() {
         url: `${SITE_URL}/`,
         image: `${SITE_URL}/images/margareth/margareth-almeida.webp`,
         telephone: `+55 ${WHATSAPP_DISPLAY}`,
+        email: CONTACT_EMAIL,
         priceRange: "$$",
         address: {
           "@type": "PostalAddress",
@@ -152,6 +154,7 @@ function buildStructuredData() {
         image: `${SITE_URL}/images/margareth/margareth-almeida.webp`,
         url: `${SITE_URL}/`,
         worksFor: { "@id": `${SITE_URL}/#consultorio` },
+        email: CONTACT_EMAIL,
         knowsAbout: [
           "Psicopedagogia",
           "Neuropsicopedagogia",

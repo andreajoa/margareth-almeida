@@ -1,4 +1,5 @@
 import {
+  EnvelopeSimple,
   InstagramLogo,
   MapPin,
   NavigationArrow,
@@ -10,6 +11,7 @@ import {
 import {
   buildWhatsAppUrl,
   CLINIC_ADDRESS,
+  CONTACT_EMAIL,
   MARGARETH_PROJECTS,
   PROFESSIONAL,
   SCOPE_ETHICAL_NOTICE,
@@ -185,6 +187,21 @@ export function ProfessionalFooter() {
                 <span>WhatsApp {WHATSAPP_DISPLAY}</span>
               </a>
 
+              <a
+                href={`mailto:${CONTACT_EMAIL}`}
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: 8,
+                  color: "#FBECDF",
+                  fontWeight: 700,
+                  wordBreak: "break-all",
+                }}
+              >
+                <EnvelopeSimple size={18} weight="fill" aria-hidden="true" />
+                <span>{CONTACT_EMAIL}</span>
+              </a>
+
               <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 4 }}>
                 <a
                   href={CLINIC_ADDRESS.googleMapsUrl}
@@ -228,7 +245,9 @@ export function ProfessionalFooter() {
             © 2026 Margareth Almeida · Atendimento Neuropsicopedagógico em
             Santos e Litoral de SP.
           </span>
-          <span>@neuromargarethapoio</span>
+          <span>
+            <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> · @neuromargarethapoio
+          </span>
         </div>
       </div>
     </footer>
