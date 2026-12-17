@@ -1,8 +1,8 @@
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://margareth-almeida.nexaclouds.online"
+  process.env.NEXT_PUBLIC_SITE_URL || "https://neuromargareth.com.br"
 ).replace(/\/$/, "");
 
-export const CONTENT_UPDATED_AT = "2026-12-16";
+export const CONTENT_UPDATED_AT = "2026-12-17";
 
 export const PROFESSIONAL = {
   name: "Margareth Almeida",
@@ -30,6 +30,8 @@ export const PROFESSIONAL = {
     "Orientação Parental e Parceria Família-Escola",
   ],
 } as const;
+
+export const CONTACT_EMAIL = "contato@neuromargareth.com.br";
 
 export const WHATSAPP_NUMBER = "5513978141244";
 export const WHATSAPP_DISPLAY = "(13) 97814-1244";

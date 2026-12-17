@@ -1,3 +1,4 @@
+import { FloatingDoodles } from "@/components/FloatingDoodles";
 import {
   BookOpenText,
   Brain,
@@ -25,6 +26,7 @@ export default function HomePage() {
       </a>
 
       <ScrollThread />
+      <FloatingDoodles />
       <MegaMenuHeader />
 
       <main id="conteudo-principal">

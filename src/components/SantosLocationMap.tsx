@@ -4,11 +4,12 @@ import { useState } from "react";
 import {
   Check,
   Copy,
+  EnvelopeSimple,
   MapPin,
   NavigationArrow,
   Path,
 } from "@phosphor-icons/react";
-import { CLINIC_ADDRESS, COASTAL_REGIONS } from "@/data/margarethData";
+import { CLINIC_ADDRESS, COASTAL_REGIONS, CONTACT_EMAIL } from "@/data/margarethData";
 
 export function SantosLocationMap() {
   const [copied, setCopied] = useState(false);
@@ -55,6 +56,15 @@ export function SantosLocationMap() {
                   {CLINIC_ADDRESS.state} · CEP {CLINIC_ADDRESS.postalCode}
                 </p>
                 <p className="address-meta">{CLINIC_ADDRESS.hours}</p>
+                <p className="address-meta">
+                  <a
+                    href={`mailto:${CONTACT_EMAIL}`}
+                    style={{ display: "inline-flex", alignItems: "center", gap: 6, fontWeight: 700, wordBreak: "break-all" }}
+                  >
+                    <EnvelopeSimple size={16} weight="fill" aria-hidden="true" />
+                    <span>{CONTACT_EMAIL}</span>
+                  </a>
+                </p>
               </div>
 
               <div className="route-buttons">
