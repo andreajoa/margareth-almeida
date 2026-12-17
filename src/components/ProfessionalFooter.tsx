@@ -93,25 +93,25 @@ export function ProfessionalFooter() {
             <h3 className="footer-col-heading">Navegação</h3>
             <ul className="footer-link-list">
               <li>
-                <a href="#por-que-procurar">Por que uma neuropsicopedagoga?</a>
+                <a href="/#por-que-procurar">Por que uma neuropsicopedagoga?</a>
               </li>
               <li>
-                <a href="#quebra-cabeca">Experiência 3D da Aprendizagem</a>
+                <a href="/#quebra-cabeca">Experiência 3D da Aprendizagem</a>
               </li>
               <li>
-                <a href="#sinais">Checklist de sinais</a>
+                <a href="/#sinais">Checklist de sinais</a>
               </li>
               <li>
-                <a href="#como-funciona">Como funciona o atendimento</a>
+                <a href="/#como-funciona">Como funciona o atendimento</a>
               </li>
               <li>
-                <a href="#ecossistema">Projetos, livros e imprensa</a>
+                <a href="/#ecossistema">Projetos, livros e imprensa</a>
               </li>
               <li>
-                <a href="#localizacao">Mapa e rotas em Santos</a>
+                <a href="/#localizacao">Mapa e rotas em Santos</a>
               </li>
               <li>
-                <a href="#duvidas">Perguntas frequentes</a>
+                <a href="/#duvidas">Perguntas frequentes</a>
               </li>
             </ul>
           </div>
