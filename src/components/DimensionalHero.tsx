@@ -9,6 +9,7 @@ import {
   WhatsappLogo,
 } from "@phosphor-icons/react";
 import { buildWhatsAppUrl, CLINIC_ADDRESS } from "@/data/margarethData";
+import { HeroHugSequence } from "@/components/HeroHugSequence";
 
 export function DimensionalHero() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -238,13 +239,7 @@ export function DimensionalHero() {
 
         <div className="hero-visual-col">
           <div ref={portraitRef} className="hero-portrait-frame">
-            <img
-              src="/images/margareth/margareth-almeida.webp"
-              alt="Margareth Almeida, Neuropsicopedagoga em Santos"
-              width={800}
-              height={1000}
-              fetchPriority="high"
-            />
+            <HeroHugSequence pinTarget={sectionRef} />
           </div>
 
           <div

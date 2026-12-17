@@ -3102,3 +3102,23 @@ button {
   .regional-grid { grid-template-columns: 1fr; }
 }
 .seo-card-cred { font-size: 13px; line-height: 1.5; color: var(--ink-soft); margin: 0 0 12px; }
+
+/* Cena do hero conduzida pelo scroll (HeroHugSequence) */
+.hero-hug {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.hero-hug-still,
+.hero-hug-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: opacity 0.35s ease;
+}
+.hero-hug-canvas {
+  display: block;
+}
