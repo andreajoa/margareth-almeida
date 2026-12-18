@@ -427,6 +427,39 @@ export const MARGARETH_PROJECTS: MargarethProject[] = [
     accent: "terra",
   },
   {
+    id: "cinco-estrategias",
+    name: "5 Estratégias para Comunicação no Autismo",
+    category: "Materiais & Imprensa",
+    badge: "Apostila Digital",
+    summary:
+      "Apostila em PDF (R$ 5,10) de Margareth Almeida, neuropsicopedagoga em Santos, com fichas, checklists, scripts e plano de 30 dias para famílias e professores apoiarem a comunicação de pessoas autistas.",
+    ctaLabel: "Conhecer a apostila",
+    url: "https://5-estrategias.neuromargareth.com.br/",
+    accent: "terra",
+  },
+  {
+    id: "atencao-em-jogo",
+    name: "Atenção em Jogo",
+    category: "Ferramentas & Loja",
+    badge: "Jogos Gratuitos",
+    summary:
+      "Jogos gratuitos criados por Margareth Almeida, neuropsicopedagoga em Santos, para a criança treinar a concentração, a memória e o hábito de pensar antes de agir. Sem anúncios e sem cadastro.",
+    ctaLabel: "Jogar agora",
+    url: "https://atencao-em-jogo.neuromargareth.com.br/",
+    accent: "navy",
+  },
+  {
+    id: "historia-maluca",
+    name: "História Maluca",
+    category: "Ferramentas & Loja",
+    badge: "Jogo de Histórias",
+    summary:
+      "Jogo gratuito de Margareth Almeida, neuropsicopedagoga em Santos, para a criança criar e contar histórias com começo, desafio, tentativa, emoção e final, no ritmo dela.",
+    ctaLabel: "Criar uma história",
+    url: "https://historia-maluca.neuromargareth.com.br/",
+    accent: "peach",
+  },
+  {
     id: "colecao-apostilas",
     name: "Coleção Margareth Almeida",
     category: "Materiais & Imprensa",
