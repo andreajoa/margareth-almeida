@@ -93,7 +93,7 @@ function cidadePage(opts: {
         h2: `Como chegar de ${opts.cidade} ao consultório`,
         paragraphs: [
           opts.acesso,
-          "O consultório fica na Avenida Ana Costa, 79A, Vila Mathias, Santos (CEP 11060-001), no corredor principal da cidade. O atendimento presencial é sempre com horário agendado.",
+          "O consultório fica na Avenida Ana Costa, 79A, Conjunto 12, Sala 1, Vila Mathias, Santos (CEP 11060-001), no corredor principal da cidade. O atendimento presencial é sempre com horário agendado.",
         ],
       },
       {
@@ -130,7 +130,7 @@ export const SEO_PAGES: SeoPage[] = [
         "Para quem mora em Santos, o consultório fica em ponto central da Av. Ana Costa, perto do Gonzaga, do Campo Grande, da Vila Belmiro, do Embaré e do centro, com fácil acesso por ônibus e carro.",
       extraFaq: {
         q: "Onde fica o consultório em Santos?",
-        a: "Na Avenida Ana Costa, 79A, Vila Mathias, Santos, SP, CEP 11060-001. O atendimento presencial é com horário agendado.",
+        a: "Na Avenida Ana Costa, 79A, Conjunto 12, Sala 1, Vila Mathias, Santos, SP, CEP 11060-001. O atendimento presencial é com horário agendado.",
       },
       related: ["neuropsicopedagoga-baixada-santista", "avaliacao-neuropsicopedagogica-santos", "autismo-aba-santos"],
     }),
