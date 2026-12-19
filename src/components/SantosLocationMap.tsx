@@ -137,7 +137,7 @@ export function SantosLocationMap() {
             />
             <div className="map-bottom-bar">
               <span>
-                <strong>Av. Ana Costa, 79A</strong> · Vila Mathias, Santos, SP
+                <strong>Av. Ana Costa, 79A, Conj. 12, Sala 1</strong> · Vila Mathias, Santos, SP
               </span>
               <div className="map-bottom-links">
                 <a

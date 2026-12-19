@@ -54,14 +54,14 @@ export const SOCIAL_LINKS = {
 } as const;
 
 export const CLINIC_ADDRESS = {
-  street: "Avenida Ana Costa, 79A",
+  street: "Avenida Ana Costa, 79A, Conjunto 12, Sala 1",
   neighborhood: "Vila Mathias",
   city: "Santos",
   state: "SP",
   postalCode: "11060-001",
   country: "Brasil",
-  full: "Avenida Ana Costa, 79A, Vila Mathias, Santos, SP, CEP 11060-001",
-  shortLine: "Av. Ana Costa, 79A · Vila Mathias, Santos",
+  full: "Avenida Ana Costa, 79A, Conjunto 12, Sala 1, Vila Mathias, Santos, SP, CEP 11060-001",
+  shortLine: "Av. Ana Costa, 79A, Conj. 12, Sala 1 · Vila Mathias, Santos",
   hours: "Atendimento presencial com horário agendado",
   latitude: -23.947,
   longitude: -46.33,
@@ -605,7 +605,7 @@ export const LOCAL_FAQS: FaqItem[] = [
   {
     question: "Onde fica o consultório presencial de Margareth Almeida em Santos?",
     answer:
-      "O consultório fica na Avenida Ana Costa, 79A, Vila Mathias, Santos, SP (CEP 11060-001). É um ponto central e de fácil acesso tanto para moradores de todos os bairros de Santos quanto para famílias que vêm de São Vicente, Praia Grande, Guarujá, Cubatão, Bertioga, Mongaguá, Itanhaém, Peruíbe e demais cidades do Litoral de São Paulo.",
+      "O consultório fica na Avenida Ana Costa, 79A, Conjunto 12, Sala 1, Vila Mathias, Santos, SP (CEP 11060-001). É um ponto central e de fácil acesso tanto para moradores de todos os bairros de Santos quanto para famílias que vêm de São Vicente, Praia Grande, Guarujá, Cubatão, Bertioga, Mongaguá, Itanhaém, Peruíbe e demais cidades do Litoral de São Paulo.",
   },
   {
     question: "Qual a diferença entre psicopedagoga e neuropsicopedagoga?",
